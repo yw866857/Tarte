@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Le Petit Délice 招牌塔類 — 草莓塔、檸檬塔、抹茶塔、覆盆莓塔等精選法式塔類甜點，每日現做，新鮮送達。" />
+  <title>招牌塔類 | Le Petit Délice</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Montserrat:wght@400;600;700;800&family=Noto+Sans+TC:wght@300;400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="icon" href="images/logo.png" type="image/png" />
+
+  <!-- Shared CSS -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- Products Page CSS -->
+  <link rel="stylesheet" href="products.css" />
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar__logo">
+        <img src="images/logo.png" alt="Le Petit Délice Logo" />
+        <span>LE PETIT DÉLICE</span>
+      </a>
+      <div class="navbar__right">
+        <ul class="navbar__links" id="navLinks">
+          <li><a href="index.html">首頁</a></li>
+          <li><a href="products.html" class="active">招牌塔類</a></li>
+          <li><a href="cakes.html">職人手作蛋糕</a></li>
+          <li><a href="gifts.html">節慶禮盒</a></li>
+          <li><a href="contact.html">實體門市</a></li>
+        </ul>
+        <div class="navbar__social">
+          <a href="https://www.instagram.com/aistarship/" class="social-icon" target="_blank" aria-label="Instagram"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+          <a href="https://www.facebook.com/" class="social-icon" target="_blank" aria-label="Facebook"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+          <a href="https://line.me/ti/g2/C59JOcqQjByz6cBR4W2j4NYxFnO7rYC5bb4yFg?utm_source=invitation&utm_medium=link_copy&utm_campaign=default" class="social-icon" target="_blank" aria-label="LINE"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M22.5,10.6c0-4.6-4.5-8.3-10-8.3C6.9,2.3,2.4,6,2.4,10.6c0,4.1,3.5,7.6,8.2,8.2c0.3,0,0.8,0.2,1,0.3c0.2,0.2,0.3,0.4,0.3,0.7 c0,0-0.1,0.9-0.1,1.1c0,0.3,0.1,0.4,0.3,0.4c0.2,0,0.4-0.1,0.6-0.2c0,0,2.6-1.7,3.5-2.4C19.7,16.5,22.5,13.8,22.5,10.6z M9.1,13.3 H6.7c-0.2,0-0.4-0.2-0.4-0.4V7.5c0-0.2,0.2-0.4,0.4-0.4s0.4,0.2,0.4,0.4v5h2.1c0.2,0,0.4,0.2,0.4,0.4S9.3,13.3,9.1,13.3z M10.4,12.9 c0,0.2-0.2,0.4-0.4,0.4S9.6,13.1,9.6,12.9V7.5c0-0.2,0.2-0.4,0.4-0.4s0.4,0.2,0.4,0.4V12.9z M13.8,12.9c0,0.2-0.2,0.4-0.4,0.4 s-0.4-0.2-0.4-0.4V8.9l-2,4.1c-0.1,0.2-0.2,0.3-0.4,0.3H10c-0.2,0-0.4-0.2-0.4-0.4V7.5c0-0.2,0.2-0.4,0.4-0.4s0.4,0.2,0.4,0.4v3.9 l2-4C12.5,7.1,12.7,7,12.9,7h0.5c0.2,0,0.4,0.2,0.4,0.4V12.9z M17.2,8.3v4.6c0,0.2-0.2,0.4-0.4,0.4H14.5c-0.2,0-0.4-0.2-0.4-0.4 s0.2-0.4,0.4-0.4h1.9v-1.4h-1.9c-0.2,0-0.4-0.2-0.4-0.4s0.2-0.4,0.4-0.4h1.9V8c0-0.2,0.2-0.4,0.4-0.4s0.4,0.2,0.4,0.4V8.3z"/></svg></a>
+          <a href="mailto:lala9990929@gmail.com" class="social-icon" aria-label="Email"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a>
+        </div>
+        <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Page Hero ===== -->
+  <section class="page-hero">
+    <div class="page-hero__bg"></div>
+    <div class="page-hero__content container">
+      <div class="page-hero__text">
+        <span class="page-hero__label">Signature Collection</span>
+        <h1 class="page-hero__title">招牌塔類</h1>
+        <p class="page-hero__desc">嚴選法國 AOP 奶油揉製塔皮，搭配每日新鮮水果與特製內餡，<br>層次豐富、外酥內嫩，每一口都是職人匠心之作。</p>
+        <div class="page-hero__stats">
+          <div class="stat">
+            <span class="stat__num">8</span>
+            <span class="stat__label">精選口味</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat">
+            <span class="stat__num">100%</span>
+            <span class="stat__label">天然食材</span>
+          </div>
+          <div class="stat__divider"></div>
+          <div class="stat">
+            <span class="stat__num">每日</span>
+            <span class="stat__label">現做新鮮</span>
+          </div>
+        </div>
+      </div>
+      <div class="page-hero__image">
+        <div class="page-hero__image-ring"></div>
+        <img src="images/products/tart_strawberry.png" alt="草莓塔" class="page-hero__img-main" id="heroFeaturedImg" />
+      </div>
+    </div>
+    <!-- Scroll indicator -->
+    <div class="page-hero__scroll">
+      <span>滾動探索</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===== Products Section ===== -->
+  <section class="products-section">
+    <div class="container">
+
+      <!-- Section Header -->
+      <div class="products-section__header fade-up">
+        <h2 class="section-title">精選塔類系列</h2>
+        <p class="products-section__desc">從清爽果香到濃郁榛果，探索每款塔類背後的法式工藝與用心。</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs fade-up" id="filterTabs">
+        <button class="filter-tab active" data-filter="all" id="filter-all">全部</button>
+        <button class="filter-tab" data-filter="fruit" id="filter-fruit">水果系列</button>
+        <button class="filter-tab" data-filter="chocolate" id="filter-chocolate">巧克力系列</button>
+        <button class="filter-tab" data-filter="nut" id="filter-nut">堅果系列</button>
+        <button class="filter-tab" data-filter="special" id="filter-special">特選口味</button>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid" id="productsGrid">
+
+        <!-- 草莓塔 -->
+        <div class="product-card fade-up" data-category="fruit" id="product-tart-strawberry">
+          <div class="product-card__badge">人氣首選</div>
+          <div class="product-card__img-wrap">
+            <img src="images/products/tart_strawberry.png" alt="草莓塔" class="product-card__img" loading="lazy" />
+            <div class="product-card__overlay">
+              <button class="product-card__quick-view" aria-label="查看詳情">
+                <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__tags">
+              <span class="tag tag--fruit">水果</span>
+              <span class="tag tag--fresh">每日現做</span>
+            </div>
+            <h3 class="product-card__name">草莓塔</h3>
+            <p class="product-card__desc-short">新鮮草莓 × 香草卡士達 × 杏仁塔皮</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="price__currency">NT$</span>
+                <span class="price__amount">220</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 檸檬塔 -->
+        <div class="product-card fade-up" data-category="fruit" id="product-tart-lemon">
+          <div class="product-card__img-wrap">
+            <img src="images/products/tart_lemon.png" alt="檸檬塔" class="product-card__img" loading="lazy" />
+            <div class="product-card__overlay">
+              <button class="product-card__quick-view" aria-label="查看詳情">
+                <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__tags">
+              <span class="tag tag--fruit">水果</span>
+            </div>
+            <h3 class="product-card__name">檸檬塔</h3>
+            <p class="product-card__desc-short">錫蘭檸檬 × 義式蛋白霜 × 布列塔尼塔皮</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="price__currency">NT$</span>
+                <span class="price__amount">200</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 抹茶塔 -->
+        <div class="product-card fade-up" data-category="special" id="product-tart-matcha">
+          <div class="product-card__badge product-card__badge--new">新品</div>
+          <div class="product-card__img-wrap">
+            <img src="images/products/tart_matcha.png" alt="抹茶塔" class="product-card__img" loading="lazy" />
+            <div class="product-card__overlay">
+              <button class="product-card__quick-view" aria-label="查看詳情">
+                <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__tags">
+              <span class="tag tag--special">特選</span>
+            </div>
+            <h3 class="product-card__name">抹茶塔</h3>
+            <p class="product-card__desc-short">京都宇治抹茶 × 白豆沙 × 日式薄脆塔皮</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="price__currency">NT$</span>
+                <span class="price__amount">240</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 巧克力塔 -->
+        <div class="product-card fade-up" data-category="chocolate" id="product-tart-chocolate">
+          <div class="product-card__img-wrap">
+            <img src="images/products/tart_chocolate.png" alt="巧克力塔" class="product-card__img" loading="lazy" />
+            <div class="product-card__overlay">
+              <button class="product-card__quick-view" aria-label="查看詳情">
+                <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__tags">
+              <span class="tag tag--chocolate">巧克力</span>
+            </div>
+            <h3 class="product-card__name">濃醇巧克力塔</h3>
+            <p class="product-card__desc-short">法芙娜 70% 黑巧克力 × 焦糖鹽之花</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="price__currency">NT$</span>
+                <span class="price__amount">230</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 覆盆莓塔 -->
+        <div class="product-card fade-up" data-category="fruit" id="product-tart-raspberry">
+          <div class="product-card__img-wrap">
+            <img src="images/products/tart_raspberry.png" alt="覆盆莓塔" class="product-card__img" loading="lazy" />
+            <div class="product-card__overlay">
+              <button class="product-card__quick-view" aria-label="查看詳情">
+                <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__tags">
+              <span class="tag tag--fruit">水果</span>
+            </div>
+            <h3 class="product-card__name">覆盆莓塔</h3>
+            <p class="product-card__desc-short">法國覆盆莓 × 玫瑰荔枝奶油 × 酥脆塔皮</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="price__currency">NT$</span>
+                <span class="price__amount">250</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 開心果塔 -->
+        <div class="product-card fade-up" data-category="nut" id="product-tart-pistachio">
+          <div class="product-card__badge product-card__badge--limited">限量</div>
+          <div class="product-card__img-wrap">
+            <img src="images/products/tart_pistachio.png" alt="開心果塔" class="product-card__img" loading="lazy" />
+            <div class="product-card__overlay">
+              <button class="product-card__quick-view" aria-label="查看詳情">
+                <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__tags">
+              <span class="tag tag--nut">堅果</span>
+            </div>
+            <h3 class="product-card__name">開心果塔</h3>
+            <p class="product-card__desc-short">西西里開心果 × 核桃費朗吉巴尼 × 金箔點綴</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="price__currency">NT$</span>
+                <span class="price__amount">280</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 芒果塔 -->
+        <div class="product-card fade-up" data-category="fruit" id="product-tart-mango">
+          <div class="product-card__img-wrap">
+            <img src="images/products/tart_mango.png" alt="芒果塔" class="product-card__img" loading="lazy" />
+            <div class="product-card__overlay">
+              <button class="product-card__quick-view" aria-label="查看詳情">
+                <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__tags">
+              <span class="tag tag--fruit">水果</span>
+              <span class="tag tag--seasonal">季節限定</span>
+            </div>
+            <h3 class="product-card__name">芒果塔</h3>
+            <p class="product-card__desc-short">愛文芒果 × 百香果卡士達 × 椰子酥粒</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="price__currency">NT$</span>
+                <span class="price__amount">260</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 無花果蜂蜜塔 -->
+        <div class="product-card fade-up" data-category="special" id="product-tart-fig-honey">
+          <div class="product-card__img-wrap">
+            <img src="images/products/tart_fig_honey.png" alt="無花果蜂蜜塔" class="product-card__img" loading="lazy" />
+            <div class="product-card__overlay">
+              <button class="product-card__quick-view" aria-label="查看詳情">
+                <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="product-card__info">
+            <div class="product-card__tags">
+              <span class="tag tag--special">特選</span>
+            </div>
+            <h3 class="product-card__name">無花果蜂蜜塔</h3>
+            <p class="product-card__desc-short">土耳其無花果 × 普羅旺斯薰衣草蜂蜜 × 瑞可塔乳酪</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="price__currency">NT$</span>
+                <span class="price__amount">270</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /products-grid -->
+
+      <!-- No Results Message -->
+      <div class="no-results" id="noResults" style="display:none;">
+        <p>此分類目前暫無商品</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== Craft Banner ===== -->
+  <section class="craft-banner">
+    <div class="craft-banner__bg"></div>
+    <div class="container craft-banner__content">
+      <div class="craft-banner__text fade-up">
+        <span class="craft-banner__label">Artisan Promise</span>
+        <h2 class="craft-banner__title">每顆塔都是<br>職人的承諾</h2>
+        <p class="craft-banner__desc">我們堅持每日手工製作，拒絕冷凍解凍，從塔皮到內餡全程監製，只為您品嚐到最真實的法式風味。</p>
+        <a href="index.html#footer" class="btn btn--primary craft-banner__cta">預約門市試吃</a>
+      </div>
+      <div class="craft-banner__icons fade-up">
+        <div class="craft-icon">
+          <div class="craft-icon__circle">
+            <svg viewBox="0 0 48 48" width="32" height="32" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 38 C12 38 8 28 8 20 C8 12 15 6 24 6 C33 6 40 12 40 20 C40 28 36 38 36 38Z"/>
+              <path d="M17 38 L31 38 L33 44 L15 44Z"/>
+              <line x1="24" y1="14" x2="24" y2="28"/>
+              <line x1="18" y1="20" x2="30" y2="20"/>
+            </svg>
+          </div>
+          <span>法式技法</span>
+        </div>
+        <div class="craft-icon">
+          <div class="craft-icon__circle">
+            <svg viewBox="0 0 48 48" width="32" height="32" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="24" cy="24" r="16"/>
+              <path d="M24 8 C24 8 32 16 32 24 C32 32 24 40 24 40 C24 40 16 32 16 24 C16 16 24 8 24 8Z"/>
+              <line x1="8" y1="24" x2="40" y2="24"/>
+            </svg>
+          </div>
+          <span>產地直送</span>
+        </div>
+        <div class="craft-icon">
+          <div class="craft-icon__circle">
+            <svg viewBox="0 0 48 48" width="32" height="32" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="24,4 29,18 44,18 32,27 37,42 24,33 11,42 16,27 4,18 19,18"/>
+            </svg>
+          </div>
+          <span>品質保證</span>
+        </div>
+        <div class="craft-icon">
+          <div class="craft-icon__circle">
+            <svg viewBox="0 0 48 48" width="32" height="32" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="8" y="20" width="32" height="22" rx="3"/>
+              <path d="M16 20 V14 C16 9 20 6 24 6 C28 6 32 9 32 14 V20"/>
+              <circle cx="24" cy="31" r="4"/>
+            </svg>
+          </div>
+          <span>無添加保證</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <img src="images/logo.png" alt="Le Petit Délice" />
+          <span>LE PETIT DÉLICE</span>
+        </div>
+        <p>堅持使用頂級法國 AOP 認證奶油與當季新鮮食材，手工打造極致細膩的法式藝術感。</p>
+        <div class="footer__social">
+          <a href="https://www.instagram.com/aistarship/" class="social-icon" target="_blank" aria-label="Instagram"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+          <a href="https://www.facebook.com/" class="social-icon" target="_blank" aria-label="Facebook"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+          <a href="https://line.me/ti/g2/C59JOcqQjByz6cBR4W2j4NYxFnO7rYC5bb4yFg?utm_source=invitation&utm_medium=link_copy&utm_campaign=default" class="social-icon" target="_blank" aria-label="LINE"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M22.5,10.6c0-4.6-4.5-8.3-10-8.3C6.9,2.3,2.4,6,2.4,10.6c0,4.1,3.5,7.6,8.2,8.2c0.3,0,0.8,0.2,1,0.3c0.2,0.2,0.3,0.4,0.3,0.7 c0,0-0.1,0.9-0.1,1.1c0,0.3,0.1,0.4,0.3,0.4c0.2,0,0.4-0.1,0.6-0.2c0,0,2.6-1.7,3.5-2.4C19.7,16.5,22.5,13.8,22.5,10.6z M9.1,13.3 H6.7c-0.2,0-0.4-0.2-0.4-0.4V7.5c0-0.2,0.2-0.4,0.4-0.4s0.4,0.2,0.4,0.4v5h2.1c0.2,0,0.4,0.2,0.4,0.4S9.3,13.3,9.1,13.3z M10.4,12.9 c0,0.2-0.2,0.4-0.4,0.4S9.6,13.1,9.6,12.9V7.5c0-0.2,0.2-0.4,0.4-0.4s0.4,0.2,0.4,0.4V12.9z M13.8,12.9c0,0.2-0.2,0.4-0.4,0.4 s-0.4-0.2-0.4-0.4V8.9l-2,4.1c-0.1,0.2-0.2,0.3-0.4,0.3H10c-0.2,0-0.4-0.2-0.4-0.4V7.5c0-0.2,0.2-0.4,0.4-0.4s0.4,0.2,0.4,0.4v3.9 l2-4C12.5,7.1,12.7,7,12.9,7h0.5c0.2,0,0.4,0.2,0.4,0.4V12.9z M17.2,8.3v4.6c0,0.2-0.2,0.4-0.4,0.4H14.5c-0.2,0-0.4-0.2-0.4-0.4 s0.2-0.4,0.4-0.4h1.9v-1.4h-1.9c-0.2,0-0.4-0.2-0.4-0.4s0.2-0.4,0.4-0.4h1.9V8c0-0.2,0.2-0.4,0.4-0.4s0.4,0.2,0.4,0.4V8.3z"/></svg></a>
+          <a href="mailto:lala9990929@gmail.com" class="social-icon" aria-label="Email"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>快速導覽</h4>
+        <ul class="footer__links">
+          <li><a href="index.html">首頁</a></li>
+          <li><a href="products.html">招牌塔類</a></li>
+          <li><a href="cakes.html">職人手作蛋糕</a></li>
+          <li><a href="gifts.html">節慶禮盒</a></li>
+          <li><a href="contact.html">實體門市</a></li>
+        </ul>
+      </div>
+      <div class="footer__contact">
+        <h4>聯絡我們</h4>
+        <p>📍 台北市大安區仁愛路四段 68 號</p>
+        <p>📞 (02) 2700-1234</p>
+        <p>✉️ info@lepetitdelice.tw</p>
+        <p>🕐 週一至週日 10:00 – 21:00</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Le Petit Délice. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ===== Back to Top Button ===== -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+
+
+  <!-- External JS -->
+  <script src="products.js"></script>
+</body>
+</html>

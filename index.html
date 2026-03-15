@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Le Petit Délice — 堅持使用頂級法國 AOP 認證奶油與當季新鮮食材，手工打造極致細膩的法式藝術感。" />
+  <title>Le Petit Délice | 法式手工甜點</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Montserrat:wght@400;600;700;800&family=Noto+Sans+TC:wght@300;400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="icon" href="images/logo.png" type="image/png" />
+  
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="navbar__logo">
+        <img src="images/logo.png" alt="Le Petit Délice Logo" />
+        <span>LE PETIT DÉLICE</span>
+      </a>
+      <div class="navbar__right">
+        <ul class="navbar__links" id="navLinks">
+          <li><a href="#" class="active">首頁</a></li>
+          <li><a href="products.html">招牌塔類</a></li>
+          <li><a href="cakes.html">職人手作蛋糕</a></li>
+          <li><a href="gifts.html">節慶禮盒</a></li>
+          <li><a href="contact.html">實體門市</a></li>
+        </ul>
+        <div class="navbar__social">
+          <a href="https://www.instagram.com/aistarship/" class="social-icon" target="_blank" aria-label="Instagram"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+          <a href="https://www.facebook.com/" class="social-icon" target="_blank" aria-label="Facebook"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+          <a href="https://line.me/ti/g2/C59JOcqQjByz6cBR4W2j4NYxFnO7rYC5bb4yFg?utm_source=invitation&utm_medium=link_copy&utm_campaign=default" class="social-icon" target="_blank" aria-label="LINE"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M22.5,10.6c0-4.6-4.5-8.3-10-8.3C6.9,2.3,2.4,6,2.4,10.6c0,4.1,3.5,7.6,8.2,8.2c0.3,0,0.8,0.2,1,0.3c0.2,0.2,0.3,0.4,0.3,0.7 c0,0-0.1,0.9-0.1,1.1c0,0.3,0.1,0.4,0.3,0.4c0.2,0,0.4-0.1,0.6-0.2c0,0,2.6-1.7,3.5-2.4C19.7,16.5,22.5,13.8,22.5,10.6z M9.1,13.3 H6.7c-0.2,0-0.4-0.2-0.4-0.4V7.5c0-0.2,0.2-0.4,0.4-0.4s0.4,0.2,0.4,0.4v5h2.1c0.2,0,0.4,0.2,0.4,0.4S9.3,13.3,9.1,13.3z M10.4,12.9 c0,0.2-0.2,0.4-0.4,0.4S9.6,13.1,9.6,12.9V7.5c0-0.2,0.2-0.4,0.4-0.4s0.4,0.2,0.4,0.4V12.9z M13.8,12.9c0,0.2-0.2,0.4-0.4,0.4 s-0.4-0.2-0.4-0.4V8.9l-2,4.1c-0.1,0.2-0.2,0.3-0.4,0.3H10c-0.2,0-0.4-0.2-0.4-0.4V7.5c0-0.2,0.2-0.4,0.4-0.4s0.4,0.2,0.4,0.4v3.9 l2-4C12.5,7.1,12.7,7,12.9,7h0.5c0.2,0,0.4,0.2,0.4,0.4V12.9z M17.2,8.3v4.6c0,0.2-0.2,0.4-0.4,0.4H14.5c-0.2,0-0.4-0.2-0.4-0.4 s0.2-0.4,0.4-0.4h1.9v-1.4h-1.9c-0.2,0-0.4-0.2-0.4-0.4s0.2-0.4,0.4-0.4h1.9V8c0-0.2,0.2-0.4,0.4-0.4s0.4,0.2,0.4,0.4V8.3z"/></svg></a>
+          <a href="mailto:lala9990929@gmail.com" class="social-icon" aria-label="Email"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a>
+        </div>
+        <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Hero Banner ===== -->
+  <section class="hero" id="hero">
+    <div class="hero__slides">
+      <div class="hero__slide active">
+        <img src="images/hero/hero.jpg" alt="法式甜點展示" />
+      </div>
+      <div class="hero__slide">
+        <img src="images/hero/hero_2.jpg" alt="精緻甜點工藝" />
+      </div>
+      <div class="hero__slide">
+        <img src="images/hero/hero_3.jpg" alt="手工甜點製作" />
+      </div>
+    </div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <h1 class="hero__title">Crafting Sweet Moments<br>of Pure Joy</h1>
+      <p class="hero__subtitle">每一口都是味蕾的旅行，堅持使用頂級法國 AOP 認證奶油與當季新鮮食材，手工打造極致細膩的法式藝術感。</p>
+      <div class="hero__buttons">
+        <a href="#" class="btn btn--primary">立即預訂</a>
+        <a href="#concept" class="btn btn--outline">探索風味</a>
+      </div>
+    </div>
+    <div class="hero__dots">
+      <button class="hero__dot active" data-slide="0" aria-label="Slide 1"></button>
+      <button class="hero__dot" data-slide="1" aria-label="Slide 2"></button>
+      <button class="hero__dot" data-slide="2" aria-label="Slide 3"></button>
+    </div>
+  </section>
+
+  <!-- ===== Concept Section ===== -->
+  <section class="concept" id="concept">
+    <div class="container">
+      <h2 class="section-title fade-up">Artisan Craftsmanship<br>In Every Bite</h2>
+      <div class="concept__carousel fade-up">
+        <div class="concept__track">
+          <!-- First set -->
+          <div class="concept__item"><img src="images/products/tart_strawberry.png" alt="草莓塔" /></div>
+          <div class="concept__item"><img src="images/products/tart_lemon.png" alt="檸檬塔" /></div>
+          <div class="concept__item"><img src="images/products/tart_matcha.png" alt="抹茶塔" /></div>
+          <div class="concept__item"><img src="images/products/tart_chocolate.png" alt="巧克力塔" /></div>
+          <div class="concept__item"><img src="images/products/cake_millefeuille.png" alt="千層派" /></div>
+          <div class="concept__item"><img src="images/products/tart_raspberry.png" alt="覆盆莓塔" /></div>
+          <div class="concept__item"><img src="images/products/tart_pistachio.png" alt="開心果塔" /></div>
+          <div class="concept__item"><img src="images/products/tart_mango.png" alt="芒果塔" /></div>
+          <!-- Duplicate for seamless loop -->
+          <div class="concept__item"><img src="images/products/tart_strawberry.png" alt="草莓塔" /></div>
+          <div class="concept__item"><img src="images/products/tart_lemon.png" alt="檸檬塔" /></div>
+          <div class="concept__item"><img src="images/products/tart_matcha.png" alt="抹茶塔" /></div>
+          <div class="concept__item"><img src="images/products/tart_chocolate.png" alt="巧克力塔" /></div>
+          <div class="concept__item"><img src="images/products/cake_millefeuille.png" alt="千層派" /></div>
+          <div class="concept__item"><img src="images/products/tart_raspberry.png" alt="覆盆莓塔" /></div>
+          <div class="concept__item"><img src="images/products/tart_pistachio.png" alt="開心果塔" /></div>
+          <div class="concept__item"><img src="images/products/tart_mango.png" alt="芒果塔" /></div>
+        </div>
+      </div>
+      <a href="#" class="btn btn--accent fade-up">瀏覽全部品項</a>
+      <p class="concept__desc fade-up">從經典的馬卡龍到極致工藝的聖多諾黑，我們將法式傳統與現代創意完美結合。</p>
+    </div>
+  </section>
+
+  <!-- ===== Features Section ===== -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="features__grid">
+        <div class="feature-card fade-up">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 48 48">
+              <polygon points="24,2 29.5,18 47,18 33,28 37.5,45 24,35 10.5,45 15,28 1,18 18.5,18" />
+            </svg>
+          </div>
+          <h3 class="feature-card__title">Premium Ingredients</h3>
+          <p class="feature-card__text">頂級天然食材</p>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 48 48">
+              <ellipse cx="24" cy="34" rx="18" ry="8" />
+              <path d="M6 34 C6 34 6 22 24 22 C42 22 42 34 42 34" />
+              <path d="M10 22 C10 16 14 8 24 8 C34 8 38 16 38 22" />
+              <line x1="24" y1="2" x2="24" y2="8" />
+              <line x1="18" y1="4" x2="20" y2="9" />
+              <line x1="30" y1="4" x2="28" y2="9" />
+            </svg>
+          </div>
+          <h3 class="feature-card__title">Daily Freshly Baked</h3>
+          <p class="feature-card__text">每日現做現烤</p>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-card__icon">
+            <svg viewBox="0 0 48 48">
+              <rect x="8" y="14" width="32" height="28" rx="3" />
+              <path d="M8 14 L24 2 L40 14" />
+              <path d="M16 42 V28 H32 V42" />
+              <path d="M0 22 Q24 16 48 22" stroke-dasharray="4 3" />
+              <line x1="24" y1="2" x2="24" y2="0" />
+              <circle cx="24" cy="8" r="0" />
+              <!-- Bow -->
+              <path d="M18 14 Q24 8 30 14" />
+              <path d="M24 14 L24 10" />
+              <path d="M20 10 Q24 6 28 10" />
+            </svg>
+          </div>
+          <h3 class="feature-card__title">Exquisite Packaging</h3>
+          <p class="feature-card__text">精緻禮盒包裝</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Experience Section ===== -->
+  <section class="experience" id="experience">
+    <div class="container">
+      <div class="experience__text fade-up">
+        <h2 class="section-title">給你最療癒的<br>午後時光</h2>
+        <p>不只是甜點，更是對生活的熱愛。從清爽的檸檬塔到濃郁的千層派，我們為您挑選最契合心情的甜蜜滋味。</p>
+      </div>
+      <div class="experience__images fade-up">
+        <img src="images/experience/experience_1.png" alt="療癒法式甜點空間" />
+        <img src="images/experience/experience_2.png" alt="午後甜點時光" />
+        <img src="images/experience/experience_3.png" alt="精緻法式甜點" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Reviews Section ===== -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <div class="reviews__header fade-up">
+        <h2 class="section-title">Sweet Words from Our Guests</h2>
+        <p class="reviews__subtitle">Shared Joy & Sweet Stories</p>
+      </div>
+      
+      <div class="reviews__wrapper fade-up">
+        <button class="reviews__nav reviews__nav--prev" aria-label="Previous review">
+          <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+        
+        <div class="reviews__slider">
+          <div class="reviews__track" id="reviewsTrack">
+            <!-- Review 1 -->
+            <div class="review-card">
+              <div class="review-card__stars">★★★★★</div>
+              <h3 class="review-card__title">極致的味蕾享受！</h3>
+              <p class="review-card__text">檸檬塔的酸甜比例拿捏得非常完美，每一口都能感受到主廚的用心。強烈推薦！</p>
+              <div class="review-card__author">
+                <div class="review-card__avatar">JH</div>
+                <div class="review-card__info">
+                  <span class="review-card__name">Jason H.</span>
+                  <span class="review-card__date">2 天前</span>
+                </div>
+              </div>
+            </div>
+            <!-- Review 2 -->
+            <div class="review-card">
+              <div class="review-card__stars">★★★★★</div>
+              <h3 class="review-card__title">包裝精美，送禮首選</h3>
+              <p class="review-card__text">買了節慶禮盒送給客戶，大家都讚不絕口！馬卡龍的口感層次豐富，不死甜。</p>
+              <div class="review-card__author">
+                <div class="review-card__avatar">LC</div>
+                <div class="review-card__info">
+                  <span class="review-card__name">Linda C.</span>
+                  <span class="review-card__date">1 週前</span>
+                </div>
+              </div>
+            </div>
+            <!-- Review 3 -->
+            <div class="review-card">
+              <div class="review-card__stars">★★★★★</div>
+              <h3 class="review-card__title">彷彿置身巴黎</h3>
+              <p class="review-card__text">千層派的酥脆度令人驚艷，搭配香草卡士達醬，真的是我吃過最好吃的甜點之一。</p>
+              <div class="review-card__author">
+                <div class="review-card__avatar">MK</div>
+                <div class="review-card__info">
+                  <span class="review-card__name">Michelle K.</span>
+                  <span class="review-card__date">3 天前</span>
+                </div>
+              </div>
+            </div>
+            <!-- Review 4 -->
+            <div class="review-card">
+              <div class="review-card__stars">★★★★★</div>
+              <h3 class="review-card__title">抹茶控必吃</h3>
+              <p class="review-card__text">抹茶塔的茶味非常濃郁，帶有微苦的回甘，搭配底部的酥脆塔皮，簡直是絕配。</p>
+              <div class="review-card__author">
+                <div class="review-card__avatar">YL</div>
+                <div class="review-card__info">
+                  <span class="review-card__name">Yuan L.</span>
+                  <span class="review-card__date">2 週前</span>
+                </div>
+              </div>
+            </div>
+            <!-- Review 5 -->
+            <div class="review-card">
+              <div class="review-card__stars">★★★★★</div>
+              <h3 class="review-card__title">完美的下午茶時光</h3>
+              <p class="review-card__text">甜點不僅好吃，門市的氛圍也非常好。服務人員親切專業，下次還會再來。</p>
+              <div class="review-card__author">
+                <div class="review-card__avatar">SW</div>
+                <div class="review-card__info">
+                  <span class="review-card__name">Sarah W.</span>
+                  <span class="review-card__date">5 天前</span>
+                </div>
+              </div>
+            </div>
+            <!-- Review 6 -->
+            <div class="review-card">
+              <div class="review-card__stars">★★★★★</div>
+              <h3 class="review-card__title">巧克力塔驚為天人</h3>
+              <p class="review-card__text">對於重度巧克力愛好者來說，這款巧克力塔的濃郁度完全過關！非常高級的味道。</p>
+              <div class="review-card__author">
+                <div class="review-card__avatar">AJ</div>
+                <div class="review-card__info">
+                  <span class="review-card__name">Alex J.</span>
+                  <span class="review-card__date">1 週前</span>
+                </div>
+              </div>
+            </div>
+            <!-- Review 7 -->
+            <div class="review-card">
+              <div class="review-card__stars">★★★★★</div>
+              <h3 class="review-card__title">新鮮水果的饗宴</h3>
+              <p class="review-card__text">草莓塔上的草莓非常新鮮多汁，卡士達醬也不會搶走水果的風采，平衡得很好。</p>
+              <div class="review-card__author">
+                <div class="review-card__avatar">KL</div>
+                <div class="review-card__info">
+                  <span class="review-card__name">Kevin L.</span>
+                  <span class="review-card__date">4 天前</span>
+                </div>
+              </div>
+            </div>
+            <!-- Review 8 -->
+            <div class="review-card">
+              <div class="review-card__stars">★★★★★</div>
+              <h3 class="review-card__title">開心果口味很特別</h3>
+              <p class="review-card__text">第一次嘗試開心果塔，堅果香氣十足，口感豐富，推薦給喜歡嚐鮮的朋友。</p>
+              <div class="review-card__author">
+                <div class="review-card__avatar">RN</div>
+                <div class="review-card__info">
+                  <span class="review-card__name">Rachel N.</span>
+                  <span class="review-card__date">1 週前</span>
+                </div>
+              </div>
+            </div>
+            <!-- Review 9 -->
+            <div class="review-card">
+              <div class="review-card__stars">★★★★★</div>
+              <h3 class="review-card__title">用心實在的店家</h3>
+              <p class="review-card__text">吃得出來每一款甜點都是用很好的食材製作的，價格雖然偏高但絕對物有所值。</p>
+              <div class="review-card__author">
+                <div class="review-card__avatar">TH</div>
+                <div class="review-card__info">
+                  <span class="review-card__name">Tom H.</span>
+                  <span class="review-card__date">3 週前</span>
+                </div>
+              </div>
+            </div>
+            <!-- Review 10 -->
+            <div class="review-card">
+              <div class="review-card__stars">★★★★★</div>
+              <h3 class="review-card__title">慶生蛋糕推薦</h3>
+              <p class="review-card__text">訂了職人手作蛋糕幫家人慶生，外觀精緻，口味大家都很喜歡，是成功的慶生！</p>
+              <div class="review-card__author">
+                <div class="review-card__avatar">EC</div>
+                <div class="review-card__info">
+                  <span class="review-card__name">Emily C.</span>
+                  <span class="review-card__date">2 週前</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <button class="reviews__nav reviews__nav--next" aria-label="Next review">
+          <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <img src="images/logo.png" alt="Le Petit Délice" />
+          <span>LE PETIT DÉLICE</span>
+        </div>
+        <p>堅持使用頂級法國 AOP 認證奶油與當季新鮮食材，手工打造極致細膩的法式藝術感。</p>
+        <div class="footer__social">
+          <a href="https://www.instagram.com/aistarship/" class="social-icon" target="_blank" aria-label="Instagram"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+          <a href="https://www.facebook.com/" class="social-icon" target="_blank" aria-label="Facebook"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+          <a href="https://line.me/ti/g2/C59JOcqQjByz6cBR4W2j4NYxFnO7rYC5bb4yFg?utm_source=invitation&utm_medium=link_copy&utm_campaign=default" class="social-icon" target="_blank" aria-label="LINE"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M22.5,10.6c0-4.6-4.5-8.3-10-8.3C6.9,2.3,2.4,6,2.4,10.6c0,4.1,3.5,7.6,8.2,8.2c0.3,0,0.8,0.2,1,0.3c0.2,0.2,0.3,0.4,0.3,0.7 c0,0-0.1,0.9-0.1,1.1c0,0.3,0.1,0.4,0.3,0.4c0.2,0,0.4-0.1,0.6-0.2c0,0,2.6-1.7,3.5-2.4C19.7,16.5,22.5,13.8,22.5,10.6z M9.1,13.3 H6.7c-0.2,0-0.4-0.2-0.4-0.4V7.5c0-0.2,0.2-0.4,0.4-0.4s0.4,0.2,0.4,0.4v5h2.1c0.2,0,0.4,0.2,0.4,0.4S9.3,13.3,9.1,13.3z M10.4,12.9 c0,0.2-0.2,0.4-0.4,0.4S9.6,13.1,9.6,12.9V7.5c0-0.2,0.2-0.4,0.4-0.4s0.4,0.2,0.4,0.4V12.9z M13.8,12.9c0,0.2-0.2,0.4-0.4,0.4 s-0.4-0.2-0.4-0.4V8.9l-2,4.1c-0.1,0.2-0.2,0.3-0.4,0.3H10c-0.2,0-0.4-0.2-0.4-0.4V7.5c0-0.2,0.2-0.4,0.4-0.4s0.4,0.2,0.4,0.4v3.9 l2-4C12.5,7.1,12.7,7,12.9,7h0.5c0.2,0,0.4,0.2,0.4,0.4V12.9z M17.2,8.3v4.6c0,0.2-0.2,0.4-0.4,0.4H14.5c-0.2,0-0.4-0.2-0.4-0.4 s0.2-0.4,0.4-0.4h1.9v-1.4h-1.9c-0.2,0-0.4-0.2-0.4-0.4s0.2-0.4,0.4-0.4h1.9V8c0-0.2,0.2-0.4,0.4-0.4s0.4,0.2,0.4,0.4V8.3z"/></svg></a>
+          <a href="mailto:lala9990929@gmail.com" class="social-icon" aria-label="Email"><svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>快速導覽</h4>
+        <ul class="footer__links">
+          <li><a href="index.html">首頁</a></li>
+          <li><a href="products.html">招牌塔類</a></li>
+          <li><a href="cakes.html">職人手作蛋糕</a></li>
+          <li><a href="gifts.html">節慶禮盒</a></li>
+          <li><a href="contact.html">實體門市</a></li>
+        </ul>
+      </div>
+      <div class="footer__contact">
+        <h4>聯絡我們</h4>
+        <p>📍 台北市大安區仁愛路四段 68 號</p>
+        <p>📞 (02) 2700-1234</p>
+        <p>✉️ info@lepetitdelice.tw</p>
+        <p>🕐 週一至週日 10:00 – 21:00</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Le Petit Délice. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ===== Back to Top Button ===== -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
+  <!-- External JS -->
+  <script src="script.js"></script>
+</body>
+</html>
